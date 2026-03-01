@@ -213,7 +213,7 @@
     }
 
     /* ── TEACHING ── */
-    .teaching-list { display: flex; flex-direction: column; gap: 1.2rem; }
+    .teaching-list { display: flex; flex-direction: column; gap: 0.75rem; }
     .teach-item {
       display: grid;
       grid-template-columns: 80px 1fr;
@@ -503,30 +503,7 @@
 
     <div class="teaching-list">
 
-      <!-- IF110 -->
-      <div class="teach-item">
-        <div class="teach-years">2023–26</div>
-        <div>
-          <div class="teach-title">IF110 — Operating Systems <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">37 HETD · Labs · L3</span></div>
-          <div class="teach-detail">
-            Introduction to Unix and the Bash shell: file system, process management, scripting.
-            Groups of 20–25 students. (<a href="https://www.labri.fr/perso/jbruneau/tps" target="_blank" style="color:var(--accent);">course link</a>)
-          </div>
-        </div>
-      </div>
-
-      <!-- RE343 -->
-      <div class="teach-item">
-        <div class="teach-years">2023–24</div>
-        <div>
-          <div class="teach-title">RE343 — Network Interconnection <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">14 HETD · Lecture · M1</span></div>
-          <div class="teach-detail">
-            L2/L3 interconnection: STP, routing algorithms (Dijkstra), routing protocols (RIP, OSPF, EIGRP, BGP). Groups of 20–25 students.
-          </div>
-        </div>
-      </div>
-
-      <!-- EIN8-SECU2 -->
+      <!-- EIN8-SECU2 — 2025 -->
       <div class="teach-item">
         <div class="teach-years">2025–26</div>
         <div>
@@ -537,64 +514,7 @@
         </div>
       </div>
 
-      <!-- RE220 -->
-      <div class="teach-item">
-        <div class="teach-years">2023–24</div>
-        <div>
-          <div class="teach-title">RE220 — Telecom Networks (1G–5G) <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">20 HETD · Lecture · M2</span></div>
-          <div class="teach-detail">
-            Evolution of operator networks from 1G to 5G: radio access, core network, SDN/NFV, signal processing aspects. Co-creator of course materials (~60 pages, still in use today). Groups of 40–50.
-            (<a href="https://drive.google.com/drive/folders/1ZZ5EJnDE2ZRdtFW7KEHf1rxb3MiamX3u?usp=drive_link" target="_blank" style="color:var(--accent);">course slides</a>)
-          </div>
-        </div>
-      </div>
-
-      <!-- RE357 / RE360 / RESA -->
-      <div class="teach-item">
-        <div class="teach-years">2023–26</div>
-        <div>
-          <div class="teach-title">RE357 / RE360 / RESA2-3 — Software-Defined Networking ★ <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">~36 HETD · Lecture+Lab · M2 · <em>Module coordinator</em></span></div>
-          <div class="teach-detail">
-            SDN architectures, Ryu controller, Mininet/Containernet emulator (firewall, load balancing, STP implementation). Introduction to DevOps (Docker, Docker Compose, Kubernetes).
-            (<a href="https://github.com/RomainDulout/5GCourse/tree/main/SDN" target="_blank" style="color:var(--accent);">GitHub</a>)
-          </div>
-        </div>
-      </div>
-
-      <!-- IT325 / IT372 -->
-      <div class="teach-item">
-        <div class="teach-years">2023–25</div>
-        <div>
-          <div class="teach-title">IT325 / IT372 — Embedded Systems & IoT Design <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">16 HETD · Labs · M2</span></div>
-          <div class="teach-detail">
-            Rapid prototyping on Raspberry Pi. Pub/Sub approach for IoT: MQTT protocol (authentication, QoS, flow definition). Groups of 15–20 students.
-          </div>
-        </div>
-      </div>
-
-      <!-- RE348 -->
-      <div class="teach-item">
-        <div class="teach-years">2023–25</div>
-        <div>
-          <div class="teach-title">RE348 — Information System Security (IoT) <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">10 HETD · Lecture · M2</span></div>
-          <div class="teach-detail">
-            Main attack categories (network, physical, application). Blockchain as a potential solution for securing IoT communications (DoS attacks, authentication, access control). Groups of 15–20 students.
-          </div>
-        </div>
-      </div>
-
-      <!-- RE331 -->
-      <div class="teach-item">
-        <div class="teach-years">2023–25</div>
-        <div>
-          <div class="teach-title">RE331 — Internet of Things Security <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">~7 HETD · Lecture · M2</span></div>
-          <div class="teach-detail">
-            Classical IoT attacks: side-channel attacks (theory) and ARP spoofing with Scapy (practice). Groups of 15–20 students.
-          </div>
-        </div>
-      </div>
-
-      <!-- PR307 -->
+      <!-- PR307 — 2024 -->
       <div class="teach-item">
         <div class="teach-years">2024–25</div>
         <div>
@@ -605,7 +525,7 @@
         </div>
       </div>
 
-      <!-- Internship supervision -->
+      <!-- Internship supervision — 2024 -->
       <div class="teach-item">
         <div class="teach-years">2024–25</div>
         <div>
@@ -616,29 +536,89 @@
         </div>
       </div>
 
+      <!-- IF110 — 2023 -->
+      <div class="teach-item">
+        <div class="teach-years">2023–26</div>
+        <div>
+          <div class="teach-title">IF110 — Operating Systems <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">37 HETD · Labs · L3</span></div>
+          <div class="teach-detail">
+            Introduction to Unix and the Bash shell: file system, process management, scripting.
+            Groups of 20–25 students.
+          </div>
+        </div>
+      </div>
+
+      <!-- RE357 / RE360 / RESA — 2023 -->
+      <div class="teach-item">
+        <div class="teach-years">2023–26</div>
+        <div>
+          <div class="teach-title">RE357 / RE360 / RESA2-3 — Software-Defined Networking ★ <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">~36 HETD · Lecture+Lab · M2 · <em>Module coordinator</em></span></div>
+          <div class="teach-detail">
+            SDN architectures, Ryu controller, Mininet/Containernet emulator (firewall, load balancing, STP implementation). Introduction to DevOps (Docker, Docker Compose, Kubernetes).
+          </div>
+        </div>
+      </div>
+
+      <!-- IT325 / IT372 — 2023 -->
+      <div class="teach-item">
+        <div class="teach-years">2023–25</div>
+        <div>
+          <div class="teach-title">IT325 / IT372 — Embedded Systems & IoT Design <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">16 HETD · Labs · M2</span></div>
+          <div class="teach-detail">
+            Rapid prototyping on Raspberry Pi. Pub/Sub approach for IoT: MQTT protocol (authentication, QoS, flow definition). Groups of 15–20 students.
+          </div>
+        </div>
+      </div>
+
+      <!-- RE348 — 2023 -->
+      <div class="teach-item">
+        <div class="teach-years">2023–25</div>
+        <div>
+          <div class="teach-title">RE348 — Information System Security (IoT) <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">10 HETD · Lecture · M2</span></div>
+          <div class="teach-detail">
+            Main attack categories (network, physical, application). Blockchain as a potential solution for securing IoT communications (DoS attacks, authentication, access control). Groups of 15–20 students.
+          </div>
+        </div>
+      </div>
+
+      <!-- RE331 — 2023 -->
+      <div class="teach-item">
+        <div class="teach-years">2023–25</div>
+        <div>
+          <div class="teach-title">RE331 — Internet of Things Security <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">~7 HETD · Lecture · M2</span></div>
+          <div class="teach-detail">
+            Classical IoT attacks: side-channel attacks (theory) and ARP spoofing with Scapy (practice). Groups of 15–20 students.
+          </div>
+        </div>
+      </div>
+
+      <!-- RE220 — 2023 -->
+      <div class="teach-item">
+        <div class="teach-years">2023–24</div>
+        <div>
+          <div class="teach-title">RE220 — Telecom Networks (1G–5G) <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">20 HETD · Lecture · M2</span></div>
+          <div class="teach-detail">
+            Evolution of operator networks from 1G to 5G: radio access, core network, SDN/NFV, signal processing aspects. Co-creator of course materials (~60 pages, still in use today). Groups of 40–50.
+          </div>
+        </div>
+      </div>
+
+      <!-- RE343 — 2023 -->
+      <div class="teach-item">
+        <div class="teach-years">2023–24</div>
+        <div>
+          <div class="teach-title">RE343 — Network Interconnection <span style="font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--ink-faint);font-weight:400;">14 HETD · Lecture · M1</span></div>
+          <div class="teach-detail">
+            L2/L3 interconnection: STP, routing algorithms (Dijkstra), routing protocols (RIP, OSPF, EIGRP, BGP). Groups of 20–25 students.
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 
-  <!-- ── CONTACT ── 
-  <section id="contact">
-    <p class="section-label">Contact</p>
-    <div class="contact-grid">
-      <div class="contact-line">
-        <span class="label">Email</span>
-        <a href="/cdn-cgi/l/email-protection#d4a6bbb9b5bdbafab0a1b8bba1a094a1f9b6bba6b0b1b5a1acfab2a6"><span class="__cf_email__" data-cfemail="3a4855575b5354145e4f56554f4e7a4f175855485e5f5b4f42145c48">[email&#160;protected]</span></a>
-      </div>
-      <div class="contact-line">
-        <span class="label">Location</span>
-        <span>LaBRI, Université de Bordeaux, Pessac, France</span>
-      </div>
-      <div class="contact-line">
-        <span class="label">Scholar</span>
-        <a href="https://scholar.google.com/YOUR_ID" target="_blank">Google Scholar profile</a>
-      </div>
-      <div class="contact-line">
-        <span class="label">ORCID</span>
-        <a href="https://orcid.org/YOUR_ORCID" target="_blank">orcid.org/YOUR_ORCID</a>
-      </div>
-      <div class="contact-line">
-        <span class="label">HAL</span>
-        <a href="https://hal.science/search/index/?-->
+
+</main>
+
+</body>
+</html>
